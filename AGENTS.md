@@ -10,7 +10,7 @@ Homelab - SmartTV is a public, free, hobby project: tools and guides for cleanin
 ## Rules that always apply
 
 1. **Public repo, changes only through pull requests.** Outside contributors work from forks; the maintainer (@0nskal) reviews and merges. `main` is protected: PR + code owner approval + checks `test`, `title`, `screenshots`. The maintainer may push release commits directly.
-2. **Same model as [noyex/burn](https://github.com/noyex/burn):** every visible change (launcher UI, docs layout, icon) needs **screenshots** in the PR description (before and after when changing something existing). Not visible → write "No UI change". Details: [CONTRIBUTING.md](CONTRIBUTING.md).
+2. **Screenshots for every visible change.** Launcher UI, docs layout or icon: show it in the PR description, before and after when the thing already existed. Nothing visible changes → write "No UI change". Details: [CONTRIBUTING.md](CONTRIBUTING.md).
 3. **PR title = Conventional Commits** in English (`feat: …`, `fix: …`, `docs: …`). Description in English and Polish. Use `.github/pull_request_template.md`.
 4. **PR screenshots live on the orphan branch `pr-screenshots`** (folder per PR), linked by raw URL, never committed to `main`.
 5. **Releases:** update `CHANGELOG.md` (English first, Polish below), bump `__version__` in `tv.py`, tag `vX.Y.Z`. Release only when the maintainer asks.
@@ -22,4 +22,4 @@ Homelab - SmartTV is a public, free, hobby project: tools and guides for cleanin
 
 ## Ustalenia po polsku (skrót)
 
-Repo publiczne; zmiany tylko przez PR z forka ze zrzutami ekranu (jak w Burn); tytuł PR w formacie Conventional Commits po angielsku, opis po angielsku i polsku; zrzuty trzymamy na gałęzi `pr-screenshots`; przed PR testy (`python -m unittest discover -s tests`); teksty w dwóch językach (angielski pierwszy); nic nie jest wyłączane bez jawnej flagi `--disable`, najpierw backup; żadnych danych osobistych w repo (IP swojej sieci, SSID, MAC, numery seryjne, konta, zrzuty urządzeń); wydanie tylko na prośbę opiekuna.
+Repo publiczne; zmiany tylko przez PR z forka; widoczna zmiana = zrzuty ekranu w opisie (przed i po), niewidoczna = „No UI change”; tytuł PR w formacie Conventional Commits po angielsku, opis po angielsku i polsku; zrzuty trzymamy na gałęzi `pr-screenshots`; przed PR testy (`python -m unittest discover -s tests`); teksty w dwóch językach (angielski pierwszy); nic nie jest wyłączane bez jawnej flagi `--disable`, najpierw backup; żadnych danych osobistych w repo (IP swojej sieci, SSID, MAC, numery seryjne, konta, zrzuty urządzeń); wydanie tylko na prośbę opiekuna.
